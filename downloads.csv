@@ -74,3 +74,6 @@ date,tag,asset,downloads,total
 2026-12-12,v0.15.0,latest.json,2,2
 2026-12-12,v0.15.0,WildObserve-amd64.deb,1,1
 2026-12-12,v0.15.0,WildObserve.dmg,2,2
+2026-12-13,v0.15.0,latest.json,2,4
+2026-12-13,v0.15.0,WildObserve-amd64.deb,0,1
+2026-12-13,v0.15.0,WildObserve.dmg,0,2
